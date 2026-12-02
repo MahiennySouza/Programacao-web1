@@ -1,2 +1,1 @@
-💻LOJA WEB 
- Comércio eletrônico com JDBC.
+💻LOJA WEB - Comércio eletrônico com JDBC.
