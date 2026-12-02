@@ -4,6 +4,7 @@ CREATE TABLE IF NOT EXISTS produtos (
     descricao VARCHAR(255) NOT NULL,
     preco NUMERIC(10,2) NOT NULL CHECK (preco >= 0));
 
+
 INSERT INTO produtos (nome, descricao, preco)
 VALUES
  ('Notebook', 'Eletrônico', 3500.00),
